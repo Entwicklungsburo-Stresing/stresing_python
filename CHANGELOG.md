@@ -9,11 +9,14 @@ The version is derrived from the main library [ESLSCDLL](https://github.com/Entw
 ## Unreleased
 ### Added
 ### Changed
-* Update ESLSCDLL to 4.26.1
 ### Removed
 ### Fixed
 ### Deprecated
 
+
+## 4.26.1 - 2026-12-10
+### Changed
+* Update ESLSCDLL to 4.26.1
 
 ## 4.25.0 - 2026-11-18
 ### Changed
